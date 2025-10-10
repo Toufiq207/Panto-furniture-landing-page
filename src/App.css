@@ -1,4 +1,58 @@
-div{
-    position:absolute;
-    color: #000001b3;
+/* Updated styles for full width hero section */
+#home {
+  width: 100vw;
+  position: relative;
+  left: 50%;
+  right: 50%;
+  margin-left: -50vw;
+  margin-right: -50vw;
+}
+
+div {
+  color: #000001b3;
+}
+
+/* Add responsive styles for the slick slider */
+.slick-slide {
+  padding: 0 10px;
+  display: flex;
+  justify-content: center;
+}
+
+.slick-list {
+  margin: 0 -10px;
+}
+
+.slick-slide > div {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
+
+/* Ensure images are responsive */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Additional mobile-friendly styles */
+@media (max-width: 768px) {
+  .slick-slide {
+    padding: 0 5px;
+  }
+  
+  .slick-list {
+    margin: 0 -5px;
+  }
+}
+
+/* Fix for slider on mobile */
+.slick-slider {
+  width: 100%;
+  overflow: hidden;
+}
+
+.slick-track {
+  display: flex;
+  align-items: stretch;
 }

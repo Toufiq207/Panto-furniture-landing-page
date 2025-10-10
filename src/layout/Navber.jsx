@@ -63,7 +63,7 @@ const Navber = () => {
       <Container>
           
           
-           <div className='flex justify-between px-6'>
+           <div className='flex justify-between px-6 items-center'>
                
             <Link to="/">
               <Image src={Panto} />

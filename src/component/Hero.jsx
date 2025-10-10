@@ -29,7 +29,7 @@ let searce=products.filter(item=>(item.name.toLowerCase().includes(e.target.valu
         </p>
         <div className='text-center pt-8 md:pt-[60px] relative mx-auto w-11/12 sm:w-3/4 md:w-80'>
           <input onChange={handleChange} className='w-full px-4 sm:px-6 py-2 md:py-4 bg-white/25 rounded-full border-gray-300 pl-4 sm:pl-6 pr-12 md:pr-14 text-sm sm:text-base' type="text" placeholder='Search Furniture' />
-          <div className='w-8 h-8 md:w-[40px] md:h-[40px] rounded-full bg-[#E58411] flex justify-center items-center absolute top-1/2 transform -translate-y-1/2 right-2 cursor-pointer'>
+          <div className='w-8 h-8 md:w-[40px] md:h-[40px] rounded-full bg-[#E58411] flex justify-center items-center absolute md:-bottom-[8px] -bottom-[15px] transform -translate-y-1/2 right-2 cursor-pointer'>
             <FaSearch className='text-amber-50 text-sm md:text-base'/>
           </div>
         </div>
